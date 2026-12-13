@@ -1,0 +1,7 @@
+# Secrets
+namesilo.env
+
+# Runtime files created by the script
+*.log
+namesilo_last_ip.txt
+.namesilo_ddns.lock
